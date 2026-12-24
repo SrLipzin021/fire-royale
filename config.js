@@ -1,8 +1,8 @@
 // Dados do download. O script atualizar.ps1 reescreve este arquivo a cada versão nova.
 window.JOGO = {
-    "versao":  "0.9.0",
-    "link":  "https://github.com/SrLipzin021/fire-royale/releases/download/v0.9.0/FireRoyale.apk",
-    "tamanho":  "170 MB",
-    "data":  "23/12/2026",
-    "sha256":  "17cd673ea3269776b399243aa7856172343ad1c5c2a6d2b27ad04fff65b31ef6"
+    "versao":  "0.13.1",
+    "link":  "https://github.com/SrLipzin021/fire-royale/releases/download/v0.13.1/FireRoyale.apk",
+    "tamanho":  "167 MB",
+    "data":  "24/12/2026",
+    "sha256":  "b079d52a0ded82844b148c5cd7f64804a017be526225a210314affbd305ab049"
 };
