@@ -37,6 +37,8 @@ section { padding: clamp(3.5rem, 9vw, 7rem) var(--margem); }
 .botao:focus-visible { outline-offset: -6px; outline-color: var(--noite); }
 .botao.pequeno { font-size: 1.35rem; padding: .75rem 1.4rem; --corte: polygon(.6rem 0, 100% 0, 100% calc(100% - .6rem), calc(100% - .6rem) 100%, 0 100%, 0 .6rem); }
 .botao[aria-disabled] { background: var(--linha); color: var(--apoio); cursor: default; }
+.discord { display: inline-block; margin: .6rem 0 0 1.2rem; padding: .6rem 0; font-size: 1.35rem; color: var(--texto); }
+.discord:hover { color: var(--ambar); }
 
 .abertura { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: center; min-height: min(46rem, calc(100svh - 4.6rem)); padding-block: 0; overflow: hidden; }
 .abertura-texto { grid-area: 1 / 1; padding-block: 3rem; position: relative; }
@@ -114,6 +116,7 @@ footer .marca { color: var(--texto); }
   .abertura-foto img { object-position: 50% 4%; -webkit-mask-image: linear-gradient(#000 62%, transparent); mask-image: linear-gradient(#000 62%, transparent); }
   .abertura-texto { grid-area: 2 / 1; padding: 0 0 2rem; margin-top: -2.6rem; }
   .abertura .botao { display: block; text-align: center; }
+  .discord { display: block; margin: .5rem 0 0; text-align: center; }
   .modos, .modo.largo, .modo.inverso, .grupo, .instalar, .arsenal { grid-template-columns: 1fr; }
   .modo.inverso img { order: 0; }
   .modo.largo { gap: 1.1rem; }
