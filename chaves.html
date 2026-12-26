@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fire Royale: chaves de acesso</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://player-auth.services.api.unity.com https://cloud-code.services.api.unity.com; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#0c1320">
+<link rel="icon" href="img/icone.png">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="chaves.css">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="index.html">FIRE <span>ROYALE</span></a>
+  <button class="botao pequeno" id="sair" type="button" hidden>Sair</button>
+</header>
+<main>
+  <h1>Chaves de acesso</h1>
+  <p class="recado" id="recado" role="status" hidden></p>
+
+  <form class="cartao" id="entrada">
+    <label for="mestra">Chave do dono</label>
+    <input id="mestra" type="password" autocomplete="current-password" spellcheck="false" required>
+    <label class="marcar"><input id="lembrar" type="checkbox"> Lembrar neste aparelho</label>
+    <button class="botao" type="submit">Entrar</button>
+  </form>
+
+  <div id="painel" hidden>
+    <dl class="numeros">
+      <div><dt>Jogando agora</dt><dd id="n-agora">0</dd></div>
+      <div><dt>Vagas do servidor</dt><dd id="n-vagas">0</dd></div>
+      <div><dt>Chaves criadas</dt><dd id="n-chaves">0</dd></div>
+      <div><dt>Chaves livres</dt><dd id="n-livres">0</dd></div>
+    </dl>
+
+    <div class="dupla">
+      <form class="cartao" id="criar">
+        <h2>Criar chaves</h2>
+        <div class="campos">
+          <div><label for="quantas">Quantas</label><input id="quantas" type="number" min="1" max="50" value="1" required></div>
+          <div><label for="usos">Pessoas por chave</label><input id="usos" type="number" min="1" max="100" value="1" required></div>
+          <div><label for="dias">Vale por (dias, 0 = sempre)</label><input id="dias" type="number" min="0" max="3650" value="0" required></div>
+          <div><label for="nota">Para quem</label><input id="nota" maxlength="40" placeholder="Nome ou grupo"></div>
+        </div>
+        <button class="botao" type="submit">Criar</button>
+        <div id="novas" hidden><textarea id="novas-texto" rows="4" readonly aria-label="Chaves criadas"></textarea><button class="simples" id="copiar-novas" type="button">Copiar todas</button></div>
+      </form>
+
+      <form class="cartao" id="regras">
+        <h2>Servidor</h2>
+        <label for="limite">Vagas ao mesmo tempo</label>
+        <input id="limite" type="number" min="1" max="500" required>
+        <label class="marcar"><input id="exigir" type="checkbox"> Pedir chave para entrar</label>
+        <label class="marcar"><input id="fechado" type="checkbox"> Fechar para manutenção</label>
+        <label for="aviso">Aviso da manutenção</label>
+        <input id="aviso" maxlength="120" placeholder="Voltamos às 20h">
+        <button class="botao" type="submit">Salvar</button>
+      </form>
+    </div>
+
+    <section class="lista-chaves">
+      <div class="barra-lista"><h2>Suas chaves</h2><input id="busca" type="search" placeholder="Buscar chave ou nome" aria-label="Buscar chave ou nome"><button class="simples" id="atualizar" type="button">Atualizar</button></div>
+      <p id="vazio" hidden>Nenhuma chave aqui.</p>
+      <ul id="chaves"></ul>
+    </section>
+  </div>
+</main>
+<script src="chaves.js"></script>
+</body>
+</html>

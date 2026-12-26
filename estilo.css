@@ -28,6 +28,8 @@ section { padding: clamp(3.5rem, 9vw, 7rem) var(--margem); }
 .topo nav { display: flex; gap: 1.6rem; margin-left: auto; }
 .topo nav a { text-decoration: none; color: var(--apoio); padding: .5rem 0; }
 .topo nav a:hover { color: var(--texto); }
+.topo .entrar { text-decoration: none; padding: .5rem 0; }
+.topo .entrar:hover { color: var(--ambar); }
 
 .botao { display: inline-block; background: var(--ambar); color: var(--noite); font-size: clamp(1.7rem, 4vw, 2.2rem); line-height: 1; padding: 1.15rem 2.2rem; text-decoration: none; clip-path: var(--corte); transition: background .15s; }
 .botao:hover { background: #ffc95c; }
@@ -105,7 +107,8 @@ footer .marca { color: var(--texto); }
 
 @media (max-width: 52rem) {
   .topo nav { display: none; }
-  .topo { justify-content: space-between; }
+  .topo { justify-content: space-between; gap: 1rem; }
+  .topo .entrar { margin-left: auto; }
   .abertura { grid-template-columns: 1fr; min-height: 0; padding-bottom: 1rem; }
   .abertura-foto { grid-area: 1 / 1; margin-inline: calc(var(--margem) * -1); min-height: 0; aspect-ratio: 1 / .92; }
   .abertura-foto img { object-position: 50% 4%; -webkit-mask-image: linear-gradient(#000 62%, transparent); mask-image: linear-gradient(#000 62%, transparent); }

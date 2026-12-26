@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fire Royale: sua conta</title>
+<meta name="description" content="Entre com o mesmo Google do jogo para ver seu perfil e registrar sua chave de acesso.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; script-src 'self' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; frame-src https://accounts.google.com/gsi/; connect-src https://accounts.google.com/gsi/ https://player-auth.services.api.unity.com https://cloud-code.services.api.unity.com https://cloud-save.services.api.unity.com; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#0c1320">
+<link rel="icon" href="img/icone.png">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="chaves.css">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="index.html">FIRE <span>ROYALE</span></a>
+  <button class="botao pequeno" id="sair" type="button" hidden>Sair</button>
+</header>
+<main>
+  <h1 id="titulo">Entrar</h1>
+  <p class="recado" id="recado" role="status" hidden></p>
+
+  <section class="cartao solto" id="entrada">
+    <p>Use o mesmo Google que você usa no jogo. Aqui aparecem seu perfil e sua chave de acesso.</p>
+    <div id="google"></div>
+    <details>
+      <summary>Jogo como convidado</summary>
+      <p>A conta de convidado existe só no seu celular. No jogo, abra o Perfil, vá em CONTA e vincule o Google. Seu progresso continua, e depois disso você entra aqui.</p>
+    </details>
+    <p class="fino">Ao entrar, o Google envia um comprovante de login ao serviço de contas do jogo. Veja a <a href="privacidade.html">política de privacidade</a>.</p>
+  </section>
+
+  <div id="painel" hidden>
+    <p class="fino" id="ident"></p>
+    <dl class="numeros">
+      <div><dt>Nível</dt><dd id="nivel"></dd></div>
+      <div><dt>Moedas</dt><dd id="moedas"></dd></div>
+      <div><dt>Diamantes</dt><dd id="diamantes"></dd></div>
+      <div><dt>Vitórias</dt><dd id="vitorias"></dd></div>
+      <div><dt>Eliminações</dt><dd id="eliminacoes"></dd></div>
+      <div><dt>Partidas</dt><dd id="partidas"></dd></div>
+      <div><dt>Battle Royale</dt><dd id="battle"></dd></div>
+      <div><dt>Contra Squad</dt><dd id="squad"></dd></div>
+    </dl>
+    <form class="cartao solto" id="chave">
+      <h2>Chave de acesso</h2>
+      <p id="chave-atual"></p>
+      <label for="codigo" id="chave-rotulo">Digite a chave que você recebeu</label>
+      <input id="codigo" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="24" placeholder="FR-XXXX-XXXX-XXXX" required>
+      <button class="botao" type="submit">Registrar</button>
+    </form>
+  </div>
+</main>
+<script src="conta.js"></script>
+</body>
+</html>
